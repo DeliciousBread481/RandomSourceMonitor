@@ -1,0 +1,24 @@
+modLoader="javafml"  
+loaderVersion="[47,)"  
+license="All Rights Reserved"  
+  
+[[mods]]  
+modId="randomsourcemonitor"  
+version="1.0.0"  
+displayName="RandomSource Monitor"  
+description="Monitors LegacyRandomSource calls and enhances crash reports with trace IDs"  
+authors="deliciousbread481"  
+  
+[[dependencies.randomsourcemonitor]]  
+    modId="forge"  
+    mandatory=true  
+    versionRange="[47,)"  
+    ordering="NONE"  
+    side="BOTH"  
+  
+[[dependencies.randomsourcemonitor]]  
+    modId="minecraft"  
+    mandatory=true  
+    versionRange="[1.20.1,1.21)"  
+    ordering="NONE"  
+    side="BOTH"

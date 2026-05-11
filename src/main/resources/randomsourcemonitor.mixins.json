@@ -1,0 +1,14 @@
+{  
+  "required": true,  
+  "minVersion": "0.8",  
+  "package": "com.deliciousbread481.randomsourcemonitor.mixin",  
+  "compatibilityLevel": "JAVA_17",  
+  "mixins": [  
+    "LegacyRandomSourceMixin"  
+  ],  
+  "client": [],  
+  "server": [],  
+  "injectors": {  
+    "defaultRequire": 1
+  }  
+}
